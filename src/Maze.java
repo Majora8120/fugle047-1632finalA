@@ -43,8 +43,6 @@ public class Maze {
 
 
         solveMaze();
-
-        System.out.println("Fuckyou");
     }
 
 
