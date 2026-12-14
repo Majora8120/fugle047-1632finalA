@@ -50,7 +50,7 @@ public class Maze {
             System.out.println("Failed to solve maze");
             return;
         }
-        System.out.printf("Position(%d, %d) Direction(%s)\n", startPosition.x, startPosition.y, startDirection.name());
+        System.out.printf("Position(%d, %d) Direction(N/A)\n", startPosition.x, startPosition.y);
         for (VisitRecord vr : visited) {
             System.out.println(vr.toString());
         }
