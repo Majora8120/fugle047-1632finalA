@@ -9,6 +9,21 @@ public class Position {
         this.y = y;
     }
 
+    public static Position moveInDirection(Position p, Direction d) {
+        Position pos = new Position(p.x, p.y);
+        switch (d) {
+            case NORTH -> pos.y -= 1;
+            case SOUTH -> pos.y += 1;
+            case EAST -> pos.x += 1;
+            case WEST -> pos.x -= 1;
+            default -> {
+                // assert if unimplemented direction
+                assert(false);
+            }
+        }
+        return pos;
+    }
+
     @Override
     public boolean equals(Object obj) {
         if (this == obj) {
@@ -24,5 +39,10 @@ public class Position {
     @Override
     public int hashCode() {
         return Objects.hash(x, y);
+    }
+
+    @Override
+    public String toString() {
+        return String.format("Position(%d, %d)", x, y);
     }
 }

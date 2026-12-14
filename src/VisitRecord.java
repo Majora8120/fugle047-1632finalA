@@ -27,7 +27,7 @@ public class VisitRecord {
             return false;
         }
         VisitRecord other = (VisitRecord) obj;
-        return Objects.equals(node, other.node) && direction == other.direction;
+        return Objects.equals(node.getPosition(), other.node.getPosition()) && direction == other.direction;
     }
 
     @Override
